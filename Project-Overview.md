@@ -19,7 +19,7 @@ Buildroot which was updated to build with the earliest version with raspberry pi
 
 ## Hardware platform
 
-Raspberry Pi 5 ([Buildroot board support](https://github.com/buildroot/buildroot/tree/master/board/raspberrypi)) with its onboard Wi-Fi (Infineon/Cypress CYW43455-class chip, `brcmfmac` driver) and a 5V/5A USB-C power supply. The host is a Windows 11 PC, developing inside a VirtualBox Linux VM, with its own Wi-Fi adapter to join the PiLink network once it's up.
+Raspberry Pi 5 ([Buildroot board support](https://github.com/buildroot/buildroot/tree/master/board/raspberrypi)) with its onboard Wi-Fi. 
 
 ## Open source projects
 
