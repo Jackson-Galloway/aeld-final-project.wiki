@@ -15,7 +15,7 @@ flowchart LR
 
 ## Build system
 
-Buildroot (pinned to release 2026.05.3, the first stable release after Pi 5 support landed upstream), driven from an external tree (`base_external/`) in this repo, based on `raspberrypi5_defconfig` plus the additions in `base_external/configs/pilink_rpi5_defconfig`.
+Buildroot which was updated to build with the earliest version with raspberry pi 5 support.
 
 ## Hardware platform
 
