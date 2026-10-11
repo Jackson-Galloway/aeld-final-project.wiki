@@ -7,4 +7,5 @@ PiLink turns a Raspberry Pi 5 running a custom Buildroot image into a self-hoste
 - [Project Overview](Project-Overview) — goals, architecture, hardware, and how this project builds on earlier assignments
 - [Building the Image](Building-the-Image) — how to build, flash, and boot the image
 - [Schedule](Schedule) — the three sprints, their issues, and current status
+- [Videos](Student-Demo-Videos) - Demo video link for the project
 - [README](https://github.com/Jackson-Galloway/aeld-final-project#readme) — quick summary and source layout
