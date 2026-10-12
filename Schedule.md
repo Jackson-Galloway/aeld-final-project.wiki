@@ -1,6 +1,6 @@
 # Schedule
 
-Three one-day sprints. Live tracking is on the [project board](https://github.com/users/Jackson-Galloway/projects/2/views/4); this page is a snapshot of scope per sprint.
+Three one-day sprints. Live tracking is on the [project board](https://github.com/users/Jackson-Galloway/projects/2/views/4)
 
 ## Sprint 1 — Thursday, Oct 8, 2026
 
