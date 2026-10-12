@@ -4,7 +4,7 @@ This page provides an overview of Jackson Galloway's contribution to the AESD Fi
 
 ## Video Outline
 
-See [https://photos.app.goo.gl/Ri3fqU7BYMLybZud7]
+See [Video](https://photos.app.goo.gl/Ri3fqU7BYMLybZud7)
 
 The video demonstrates:
 
