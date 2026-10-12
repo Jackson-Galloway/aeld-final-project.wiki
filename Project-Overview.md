@@ -53,3 +53,6 @@ Not used with any other course.
 - [aeld-final-project](https://github.com/Jackson-Galloway/aeld-final-project): Buildroot external tree, rootfs overlay, init scripts, PC client
 - [aeld-assignment-3-and-later](https://github.com/Jackson-Galloway/aeld-assignment-3-and-later): `aesdsocket` and `aesd-char-driver` source
 - [aeld-assignment-9](https://github.com/Jackson-Galloway/aeld-assignment-9): earlier Buildroot external-tree work this project's packaging is based on
+
+## Schedule Page
+- [Schedule Page](https://github.com/Jackson-Galloway/aeld-final-project/wiki/Schedule)
